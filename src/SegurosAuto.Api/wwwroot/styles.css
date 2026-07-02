@@ -1,0 +1,139 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  background: #f1f5f9;
+  color: #1e293b;
+  min-height: 100vh;
+}
+
+header {
+  background: #0f172a;
+  color: #fff;
+  padding: 24px 32px;
+}
+
+header p { color: #94a3b8; margin-top: 4px; }
+
+main {
+  max-width: 1100px;
+  margin: 24px auto;
+  padding: 0 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.card h2 { margin-bottom: 16px; font-size: 1.15rem; }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #475569;
+}
+
+input {
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 0.95rem;
+}
+
+input:focus { outline: 2px solid #2563eb; border-color: transparent; }
+
+.acoes-form { margin-top: 16px; display: flex; gap: 8px; }
+
+.btn {
+  padding: 10px 18px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: #fff;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background 0.15s;
+}
+
+.btn:hover { background: #f1f5f9; }
+
+.btn.primario {
+  background: #2563eb;
+  border-color: #2563eb;
+  color: #fff;
+  font-weight: 600;
+}
+
+.btn.primario:hover { background: #1d4ed8; }
+
+.btn.ativo { background: #0f172a; border-color: #0f172a; color: #fff; }
+
+.btn.pequeno { padding: 6px 10px; font-size: 0.8rem; }
+
+.btn.perigo { color: #dc2626; border-color: #fecaca; }
+.btn.perigo:hover { background: #fef2f2; }
+
+.mensagem {
+  margin-top: 12px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+}
+
+.mensagem.erro { background: #fef2f2; color: #b91c1c; }
+.mensagem.sucesso { background: #f0fdf4; color: #15803d; }
+
+.cabecalho-lista {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.filtros { display: flex; gap: 8px; }
+
+.tabela-wrapper { overflow-x: auto; }
+
+table { width: 100%; border-collapse: collapse; }
+
+th, td {
+  text-align: left;
+  padding: 12px 10px;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 0.9rem;
+  white-space: nowrap;
+}
+
+th { color: #64748b; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.04em; }
+
+.badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.badge.ativa { background: #dcfce7; color: #15803d; }
+.badge.cancelada { background: #fee2e2; color: #b91c1c; }
+.badge.expirada { background: #fef3c7; color: #b45309; }
+
+.vazio { padding: 24px; text-align: center; color: #94a3b8; }
+
+td .acoes { display: flex; gap: 6px; }

@@ -1,0 +1,40 @@
+@baseUrl = http://localhost:5259
+
+### Lista todas as apólices
+GET {{baseUrl}}/api/apolices
+
+### Lista as apólices que vencem nos próximos 30 dias
+GET {{baseUrl}}/api/apolices/vencendo
+
+### Busca uma apólice pelo id
+GET {{baseUrl}}/api/apolices/1
+
+### Registra uma nova apólice (número gerado automaticamente)
+POST {{baseUrl}}/api/apolices
+Content-Type: application/json
+
+{
+  "cpfCnpj": "529.982.247-25",
+  "placaVeiculo": "ABC1D23",
+  "valorPremio": 189.90,
+  "inicioVigencia": "2026-07-01",
+  "fimVigencia": "2027-07-01"
+}
+
+### Atualiza uma apólice
+PUT {{baseUrl}}/api/apolices/1
+Content-Type: application/json
+
+{
+  "cpfCnpj": "529.982.247-25",
+  "placaVeiculo": "XYZ9B87",
+  "valorPremio": 250.00,
+  "inicioVigencia": "2026-07-01",
+  "fimVigencia": "2027-07-01"
+}
+
+### Cancela uma apólice ativa
+PATCH {{baseUrl}}/api/apolices/1/cancelar
+
+### Exclui uma apólice
+DELETE {{baseUrl}}/api/apolices/1
