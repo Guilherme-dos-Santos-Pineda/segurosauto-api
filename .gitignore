@@ -1,0 +1,19 @@
+# Build
+bin/
+obj/
+out/
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+# Banco de dados local (recriado automaticamente na inicialização)
+*.db
+*.db-shm
+*.db-wal
+
+# Ferramentas locais
+.claude/
