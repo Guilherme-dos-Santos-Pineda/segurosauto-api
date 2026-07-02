@@ -15,5 +15,3 @@ out/
 *.db-shm
 *.db-wal
 
-# Ferramentas locais
-.claude/
